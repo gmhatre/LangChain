@@ -1,0 +1,7 @@
+langchain 
+langchain_chroma 
+openai 
+tiktoken 
+pypdf 
+langchain_openai 
+langchain-community
